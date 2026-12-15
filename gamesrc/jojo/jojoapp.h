@@ -2,8 +2,6 @@
 
 namespace jojo {
 
-std::shared_ptr<aether::core::Application> createApp(int ww, int wh);
-
 class JojoApp : public aether::core::Application
 {
 public:

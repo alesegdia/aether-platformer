@@ -2,8 +2,6 @@
 
 namespace Demux {
 
-std::shared_ptr<aether::core::Application> createApp(int ww, int wh);
-
 class DemuxApp : public aether::core::Application
 {
 public:

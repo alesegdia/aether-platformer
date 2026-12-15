@@ -4,3 +4,6 @@
 /lib/
 /build/
 /buildlite/
+
+# Local Qt version used by cmake.ps1 / cmake.sh (see qt-utils.ps1)
+qt-version.conf

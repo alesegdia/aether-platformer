@@ -1,13 +1,11 @@
+#include <aether/api/aetherapi.h>
 
+#include <SDL.h>
 
-#include "jojoapp.h"
-
-#include "jojoconfig.h"
-
-
+// The application, its first screen and the window title come from the
+// aether_create_app / aether_boot_screen / get_window_name hooks in
+// jojoapp.cpp.
 int main( int argc, char** argv )
 {
-    return jojo::createApp(jojo::JojoConfig::instance().windowWidth,
-                    jojo::JojoConfig::instance().windowHeight)
-            ->Exec(aether::core::CommandLineArguments(argc, argv));
+    return aether_run_app(argc, argv);
 }

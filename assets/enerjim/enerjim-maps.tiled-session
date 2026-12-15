@@ -3,22 +3,258 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "level1.tmx",
+    "activeFile": "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/overworld.tmx",
     "expandedProjectPaths": [
         "."
     ],
+    "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/ainatiles.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-SMALL.tmx": {
+            "scale": 3.6218749999999997,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 127.6962899050906,
+                "y": 127.83433994823125
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-bak.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 369.5,
+                "y": 1349
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-dontknowhwatsupwithshi.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 2808.6666666666665,
+                "y": 1361.3333333333333
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-new.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 984.5,
+                "y": 1098
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-prev.tmx": {
+            "scale": 0.45273437499999997,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1021.5703192407248,
+                "y": 1022.67471958585
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld.tmx": {
+            "scale": 0.45273437499999997,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1017.1527178602244,
+                "y": 1013.839516824849
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworldaina.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 697,
+                "y": 1158
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/swaptiles.tmx": {
+            "scale": 0.45273437499999997,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1021.5703192407248,
+                "y": 1022.67471958585
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/tiles.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle-L0.tmx": {
+            "scale": 1.8109374999999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 254.28817946505606,
+                "y": 254.56427955133736
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle-L1.tmx": {
+            "scale": 1.8109374999999999,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 254.8403796376186,
+                "y": 274.44348576358925
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle.tmx": {
+            "scale": 1.8109374999999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 255.3925798101812,
+                "y": 255.6686798964625
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/ainatiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/newtilesdqbased.tsx": {
+            "scaleInDock": 1
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/overworld.tmx": {
+            "scale": 4,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 759.625,
+                "y": 1857.75
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/wolnuviacastle-L0.tmx": {
+            "scale": 4,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 301.625,
+                "y": 252
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/newtilesdqbased.tsx": {
+            "scaleInDock": 1.5
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-SMALL.tmx": {
+            "scale": 4.67578125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 127.67919799498745,
+                "y": 127.67919799498746
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-bak.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1254.6666666666665,
+                "y": 1342.6666666666665
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-dontknowhwatsupwithshi.tmx": {
+            "scale": 0.58447265625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1024.8554720133668,
+                "y": 1024.8554720133666
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-final.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 540,
+                "y": 1703
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-new.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 766,
+                "y": 1346
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld-prev.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 759.5,
+                "y": 1456.5
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld.tmx": {
+            "scale": 0.33,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1024.2424242424242,
+                "y": 1025.7575757575758
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworldaina.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 635,
+                "y": 976
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastle-L0.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 328,
+                "y": 319.66666666666663
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastle-L1.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320,
+                "y": 319.66666666666663
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastle.tmx": {
+            "scale": 3,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 241.99999999999994,
+                "y": 160.33333333333331
+            }
+        },
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastlenew.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 194,
+                "y": 466
+            }
+        },
+        "C:/Users/alejandro.segui/repos/verstinia-escape/media/map.tmx": {
+            "scale": 3,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479.66666666666663,
+                "y": 479.3333333333333
+            }
+        },
+        "C:/Users/alejandro.segui/repos/verstinia-escape/media/tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        },
         "images.tsx": {
             "dynamicWrapping": true,
             "scaleInDock": 1,
-            "scaleInEditor": 1
+            "scaleInEditor": 4
         },
         "level1.tmx": {
-            "scale": 4,
-            "selectedLayer": 4,
+            "expandedObjectLayers": [
+                8
+            ],
+            "scale": 1.5,
+            "selectedLayer": 0,
             "viewCenter": {
-                "x": 571.5,
-                "y": 1542.25
+                "x": 1622,
+                "y": 798.6666666666666
             }
         },
         "tileset.tsx": {
@@ -27,21 +263,37 @@
             "scaleInEditor": 4
         }
     },
-    "last.imagePath": "C:/Users/alejandro.segui/repos/aether-platformer/assets/enerjim",
-    "map.height": 50,
+    "last.externalTilesetPath": "C:/Users/alejandro.segui/repos/lichwarrior/assets",
+    "last.imagePath": "C:/Users/alejandro.segui/repos/lichwarrior/assets",
+    "map.height": 40,
     "map.lastUsedFormat": "tmx",
-    "map.width": 100,
+    "map.renderOrder": null,
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 40,
     "openFiles": [
-        "tileset.tsx",
-        "images.tsx",
-        "level1.tmx"
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/overworld.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/wolnuviacastle-L0.tmx"
     ],
     "project": "enerjim-maps.tiled-project",
     "recentFiles": [
-        "tileset.tsx",
-        "images.tsx",
-        "level1.tmx"
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/wolnuviacastle-L0.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/maps/overworld.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-dontknowhwatsupwithshi.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastle-L1.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/wolnuviacastle-L0.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/overworld.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/overworld-new.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle-L1.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle-L0.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/wolnuviacastle.tmx",
+        "C:/Users/alejandro.segui/repos/lichwarrior/assets/00/swaptiles.tmx"
     ],
     "tileset.lastUsedFormat": "tsx",
-    "tileset.type": 1
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
 }

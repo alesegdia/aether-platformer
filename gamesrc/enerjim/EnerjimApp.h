@@ -2,8 +2,6 @@
 
 namespace enerjim {
 
-std::shared_ptr<aether::core::Application> createApp(int ww, int wh);
-
 class EnerjimApp : public aether::core::Application
 {
 public:

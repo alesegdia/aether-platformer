@@ -1,13 +1,11 @@
+#include <aether/api/aetherapi.h>
 
+#include <SDL.h>
 
-#include "EnerjimApp.h"
-
-#include "EnerjimConfig.h"
-
-
+// The application, its first screen and the window title come from the
+// aether_create_app / aether_boot_screen / get_window_name hooks in
+// EnerjimApp.cpp.
 int main( int argc, char** argv )
 {
-    return enerjim::createApp(enerjim::EnerjimConfig::instance().GetWindowWidth(),
-                    enerjim::EnerjimConfig::instance().GetWindowHeight())
-            ->Exec(aether::core::CommandLineArguments(argc, argv));
+    return aether_run_app(argc, argv);
 }

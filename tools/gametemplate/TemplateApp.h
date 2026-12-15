@@ -2,8 +2,6 @@
 
 namespace ##GAMENAME## {
 
-std::shared_ptr<aether::core::Application> createApp(int ww, int wh);
-
 class ##GAMENAME##App : public aether::core::Application
 {
 public:
