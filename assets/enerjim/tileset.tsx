@@ -66,6 +66,13 @@
    <property name="collision" value="solid"/>
   </properties>
  </tile>
+ <tile id="15">
+  <properties>
+   <property name="collision" value="ramp"/>
+   <property name="offset" value="0.5"/>
+   <property name="slope" value="-0.5"/>
+  </properties>
+ </tile>
  <tile id="16">
   <properties>
    <property name="collision" value="solid"/>
@@ -101,6 +108,12 @@
    <property name="collision" value="solid"/>
   </properties>
  </tile>
+ <tile id="23">
+  <properties>
+   <property name="collision" value="ramp"/>
+   <property name="slope" value="-0.5"/>
+  </properties>
+ </tile>
  <tile id="29">
   <properties>
    <property name="collision" value="ramp"/>
@@ -111,6 +124,19 @@
   <properties>
    <property name="collision" value="ramp"/>
    <property name="slope" value="1"/>
+  </properties>
+ </tile>
+ <tile id="38">
+  <properties>
+   <property name="collision" value="ramp"/>
+   <property name="slope" value="0.5"/>
+  </properties>
+ </tile>
+ <tile id="39">
+  <properties>
+   <property name="collision" value="ramp"/>
+   <property name="offset" value="0.5"/>
+   <property name="slope" value="0.5"/>
   </properties>
  </tile>
  <tile id="53">

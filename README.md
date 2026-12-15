@@ -67,10 +67,20 @@ The app's `Ready()` installs the debug camera with `aether::fpscamera::InstallDe
 ## Adding a game
 
 ```sh
-python tools/create-game.py tools/gametemplate gamesrc MyGame
+python tools/create-game.py MyGame
 ```
 
-This creates `gamesrc/mygame/`. Add `assets/MyGame/boot.lua`, using `assets/demux/boot.lua` as a starting point, then run the build script again. The new `mygame` executable is picked up automatically, with no build files to edit.
+This works from any directory. It creates:
+- `gamesrc/mygame/`: the code, from `tools/gametemplate/`
+- `assets/MyGame/boot.lua`: window size and camera scale, from `tools/assetstemplate/`. If `assets/MyGame/` already exists, it is left untouched.
+
+Then run the build script again. The new `mygame` executable is picked up automatically, with no build files to edit.
+
+Rules for the name:
+- It must be a C++ identifier starting with a letter, because it becomes the game's namespace and class prefix.
+- It must not clash with a C++ keyword, an engine or library namespace (`aether`, `secs`, ...), an existing build target or a Windows device name.
+
+If the name is rejected or anything else fails, the script exits with an error and writes nothing. Run `python tools/create-game.py --help` to override the template or destination folders.
 
 ## After bumping `module/aether`
 

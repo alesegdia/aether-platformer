@@ -32,6 +32,18 @@
 - [x] 5.2 `jojo`: same changes in `main.cpp` and `jojoapp.{h,cpp}`
 - [x] 5.3 `demux`: same changes in `main.cpp` and `DemuxApp.{h,cpp}`
 - [x] 5.4 `tools/gametemplate`: same changes in `main.cpp` and `TemplateApp.{h,cpp}`, using `##GAMENAME##` placeholders (`get_window_name()` returns `"##GAMENAME##"`)
+- [x] 5.5 Add `tools/assetstemplate/boot.lua` (`windowWidth`, `windowHeight`, `orthoScale`, with `##GAMENAME##` in comments)
+- [x] 5.6 Harden `tools/create-game.py`:
+  - `create-game.py <Name>` with paths resolved from the script's location, plus `--src`/`--assets-src`/`--dest`/`--assets-dest` overrides
+  - renders the assets template into `assets/<Name>/`, leaving an existing assets folder untouched
+  - name checks: identifier, C++ keyword, engine/library namespace, CMake target, Windows device name
+  - staged generation (nothing written on failure), stderr plus exit 1 on error
+  - byte-faithful copy
+  - prints next steps
+- [x] 5.7 Test the generator against scratchpad destinations:
+  - a valid name produces the full tree with no leftover placeholders, byte-identical to the template after substitution (CRLF kept)
+  - invalid and clashing names, an existing folder and a missing template each exit 1 and create nothing
+  - an existing assets folder is kept
 
 ## 6. Build verification (user runs the build)
 
@@ -45,7 +57,7 @@
 - [ ] 7.1 Launch `enerjim` from VS (startup project): window has the `boot.lua` size and the game's title, starting map and player render, no shader or asset errors in the log
 - [ ] 7.2 In `enerjim`, walk and jump against solid and one-way tiles, camera follows, N1 toggles the debug camera, Escape quits, ImGui SECS and collision panels show
 - [ ] 7.3 Launch `jojo` and `demux`; each reaches its gameplay screen and quits on Escape
-- [ ] 7.4 Run `python tools/create-game.py tools/gametemplate gamesrc Foo`, add `assets/Foo/boot.lua` (copy demux's), re-run the build script; a `foo` executable is built and starts; then delete `gamesrc/foo` and `assets/Foo`
+- [ ] 7.4 Run `python tools/create-game.py Foo`, re-run the build script; a `foo` executable is built and opens a window sized by the generated `assets/Foo/boot.lua`; then delete `gamesrc/foo` and `assets/Foo`
 
 ## 8. Docs and commit
 

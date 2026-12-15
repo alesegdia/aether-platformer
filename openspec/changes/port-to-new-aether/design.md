@@ -90,7 +90,15 @@ Replace `media/` with the contents of `module/aether/media`. Lichwarrior also ke
 `git submodule deinit` + `git rm` for `module/secs`, `module/hadron`, `module/rztl`, and remove their `.gitmodules` entries. Aether adds its own `module/secs` and `module/hadron` through `add_subdirectory` whenever `platformer` is selected, so the repo's copies would cause a duplicate-target configure error if anything added them. No game includes rztl directly. The engine publishes its rztl as a SYSTEM include anyway.
 
 ### D9. Template and generator
-`tools/gametemplate/{main.cpp,TemplateApp.h,TemplateApp.cpp}` get the same D6 shape, with `##GAMENAME##` substitutions and `get_window_name()` returning `"##GAMENAME##"`. `tools/create-game.py` stays unchanged: with D1 there is nothing to register. The legacy `script/` generator is deleted because `tools/` replaced it in the "project generation" commit.
+`tools/gametemplate/{main.cpp,TemplateApp.h,TemplateApp.cpp}` get the same D6 shape, with `##GAMENAME##` substitutions and `get_window_name()` returning `"##GAMENAME##"`. With D1 there is nothing to register in the build. The legacy `script/` generator is deleted because `tools/` replaced it in the "project generation" commit.
+
+`tools/create-game.py` is hardened so a generated game works without manual steps:
+- **Assets template.** It now also renders `tools/assetstemplate/` into `assets/<Name>/`. That template holds a `boot.lua` with the three values the template config reads (`windowWidth`, `windowHeight`, `orthoScale`). Without it the game started with an unset window size and only a logged Lua error. If `assets/<Name>/` already exists, it is left alone and the script says so.
+- **Command line.** `python tools/create-game.py <Name>`, with paths resolved from the script's own location; `--src`, `--assets-src`, `--dest` and `--assets-dest` override them. The old 3-positional form is dropped, because its two folder arguments were always the same.
+- **Name checks.** The name must be a C++ identifier starting with a letter. It must not be a C++ keyword or an engine or library namespace. Lowercased, it must not be an existing or generated CMake target (case-insensitive, since VS project files share a folder) or a Windows device name.
+- **No partial games.** Everything is rendered into a temp folder and moved in only when complete. Errors go to stderr with exit code 1.
+- **Exact copies.** Files are processed as bytes and decoded as UTF-8 only for substitution, so line endings are preserved and binary files are copied unchanged.
+- **Deferred.** The folder is lowercased while include and asset paths keep the name's casing. That only works on case-insensitive filesystems, and is left alone while Windows is the only target.
 
 ## Risks / Trade-offs
 
