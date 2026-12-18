@@ -1,4 +1,4 @@
-startingMap = "assets/jojo/levels/level3.tmx"
+startingMap = "assets/jojo/levels/level1.tmx"
 
 walkSpeed = 2.0
 walkSpeedIncrement = 0.05

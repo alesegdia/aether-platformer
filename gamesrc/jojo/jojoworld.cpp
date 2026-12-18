@@ -245,4 +245,9 @@ namespace jojo {
 		return m_ecsWorld->engine();
 	}
 
+	secs::Engine& JojoWorld::GetECSWorld()
+	{
+		return m_ecsWorld->engine();
+	}
+
 }

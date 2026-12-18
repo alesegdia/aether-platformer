@@ -23,6 +23,7 @@ public:
     void Update(double delta);
     int LoadMapFromLua(Tmx::Map& map);
     const secs::Engine& GetECSWorld() const;
+    secs::Engine& GetECSWorld();
     void DebugTilemap();
     secs::Entity GetPlayerEntity() const
     {

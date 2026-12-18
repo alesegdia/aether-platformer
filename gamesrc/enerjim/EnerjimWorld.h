@@ -27,6 +27,7 @@ public:
         return m_ecsWorld != nullptr;
     }
     const secs::Engine& GetECSWorld() const;
+    secs::Engine& GetECSWorld();
     void DebugTilemap();
     secs::Entity GetPlayerEntity() const
     {

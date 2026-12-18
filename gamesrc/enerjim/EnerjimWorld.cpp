@@ -199,4 +199,9 @@ namespace enerjim {
 		return m_ecsWorld->engine();
 	}
 
+	secs::Engine& EnerjimWorld::GetECSWorld()
+	{
+		return m_ecsWorld->engine();
+	}
+
 }

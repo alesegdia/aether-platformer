@@ -55,7 +55,7 @@ void GameplayScreen::Update(uint64_t delta)
 
 void GameplayScreen::ImGui()
 {
-	auto ecsWorld = m_gameWorld->GetECSWorld();
+	auto& ecsWorld = m_gameWorld->GetECSWorld();
 	ImGuiECS(ecsWorld);
 	const auto& tcc = ecsWorld.GetComponent<TilemapCollisionComponent>(m_gameWorld->GetPlayerEntity());
 	aether::tilemap::ImGuiDebug(tcc.lastCollisionInfo);
