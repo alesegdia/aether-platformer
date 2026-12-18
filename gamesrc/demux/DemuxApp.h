@@ -1,3 +1,5 @@
+#pragma once
+
 #include <aether/aether.h>
 
 namespace Demux {

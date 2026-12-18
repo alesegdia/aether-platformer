@@ -1,22 +1,11 @@
 -- Viewport config
-windowWidth = 960
-windowHeight = 640
-orthoScale = 4.0
+-- The original ran in an 800x600 window showing a 168x126 px world view
+-- (non-integer scale). The port keeps the same world view at an exact 5x:
+-- 168x126 * 5 = 840x630.
+windowWidth = 840
+windowHeight = 630
+orthoScale = 5
 
--- Vania jumper config
-walkSpeed = 2.0
-jumpForce = 2.5
-coyoteTime = 0.2
-numberOfJumps = 2
-inputBufferTime = 0.2
-sustainedJumpTimeThreshold = 0.3
-
--- the jump will be sustained if the jump button is pressed for more than sustainedJumpStartTimeThreshold
-
-
--- Gravity config
-gravityFactor = 0.1
-fallingCap = 3.0
-
--- Starting map
-startingMap = "assets/enerjim/level1.tmx"
+-- World generation seed. 0 = new random seed every run (as in the original);
+-- any other value always generates the same world.
+seed = 0

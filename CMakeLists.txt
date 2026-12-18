@@ -42,6 +42,17 @@ if(TARGET tmxparser)
 endif()
 
 # ---------------------------------------------------------------------------
+# Libraries
+#
+# troidgen: C++ port of the Java room-layout generator Demux uses. Standalone
+# (no Aether dependency) so it can become its own repository later; only demux
+# links it. Its test executable, troidgen_tests, is registered with CTest
+# (TROIDGEN_BUILD_TESTS, on by default).
+# ---------------------------------------------------------------------------
+enable_testing()
+add_subdirectory(libs/troidgen)
+
+# ---------------------------------------------------------------------------
 # Games
 #
 # Every folder under gamesrc/ is a game: it becomes an executable named after
@@ -102,6 +113,11 @@ foreach(GAME_DIR ${PLATFORMER_GAME_DIRS})
     list(LENGTH GAME_SOURCES GAME_SOURCE_COUNT)
     message(STATUS "Added game: ${GAME_NAME} (${GAME_SOURCE_COUNT} source files)")
 endforeach()
+
+# Per-game libraries.
+if(TARGET demux)
+    target_link_libraries(demux PRIVATE troidgen)
+endif()
 
 # Set enerjim as the startup project in Visual Studio
 set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT enerjim)

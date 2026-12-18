@@ -1,12 +1,6 @@
-#pragma once
-
 #include "DemuxConfig.h"
 #include "aether/lua/helpers.h"
 
-
-namespace {
-
-}
 
 namespace Demux {
 
@@ -31,6 +25,11 @@ namespace Demux {
         return mOrthoScale;
     }
 
+    int64_t DemuxConfig::GetSeed() const
+    {
+        return mSeed;
+    }
+
 	DemuxConfig::DemuxConfig()
     {
         LoadLUA();
@@ -40,11 +39,15 @@ namespace Demux {
     {
         int status;
         aether::lua::LuaState L;
-        status = L.LoadFile("assets/Demux/boot.lua");
+        status = L.LoadFile("assets/demux/boot.lua");
 
-		mWindowWidth = L.GetGlobalFloat("windowWidth", status);
-		mWindowHeight = L.GetGlobalFloat("windowHeight", status);
-		mOrthoScale = L.GetGlobalFloat("orthoScale", status);
+		mWindowWidth = static_cast<int>(L.GetGlobalFloat("windowWidth", status));
+		mWindowHeight = static_cast<int>(L.GetGlobalFloat("windowHeight", status));
+		mOrthoScale = static_cast<int>(L.GetGlobalFloat("orthoScale", status));
+
+		// Lua numbers are doubles, exact for seeds up to 2^53.
+		const auto seed = L.GetGlobalNumber<double>("seed", status);
+		mSeed = status == 0 ? static_cast<int64_t>(seed) : 0;
     }
 
 }
